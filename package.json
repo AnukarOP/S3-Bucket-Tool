@@ -1,0 +1,29 @@
+{
+  "name": "s3-bucket-tool",
+  "version": "1.0.0",
+  "description": "Chrome extension that detects Amazon S3 buckets and related AWS resources on any website you visit, with a live count and an optional public-bucket vulnerability check.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "package": "node package.mjs"
+  },
+  "keywords": [
+    "chrome-extension",
+    "aws",
+    "s3",
+    "security",
+    "bucket",
+    "recon"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/chrome": "^0.0.280",
+    "@types/node": "^22.20.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.3"
+  }
+}
