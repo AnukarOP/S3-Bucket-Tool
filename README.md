@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/logo.svg" width="110" alt="S3 Bucket Tool" />
-
 # S3 Bucket Tool
 
-Find Amazon S3 buckets and other AWS resources on any website you visit.
-
 <img src="assets/demo.gif" width="640" alt="S3 Bbcket tool" />
-
+<div align="center">
+  <a href="https://chromewebstore.google.com/detail/s3-bucket-tool/ejilcggfgllimoigbeaimccdmnmebfap" target="_blank" rel="noopener noreferrer">
+    <img src="https://developer.chrome.com/static/docs/webstore/branding/image/206x58-chrome-web-bcb82d15b2486.png" alt="Available in the Chrome Web Store" width="206" height="58" />
+  </a>
+</div>
 </div>
 
 S3 Bucket Tool is a Chrome extension that scans the pages you open for
